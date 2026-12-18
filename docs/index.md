@@ -1,4 +1,4 @@
-# Estudios de vivienda: Argentina — Aptología (785 estudios)
+# Estudios de vivienda: Argentina — Aptología (786 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -725,6 +725,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en San Alberto (Argentina) vs Vicente Pires (Brasil): Vicente Pires (Brasil) es 2,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-san-alberto-ar-vs-vicente-pires-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-san-alberto-ar-vs-vicente-pires-br>
 - [Venta en San Bernardo (Argentina) vs San Clemente (Argentina): San Bernardo (Argentina) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-san-bernardo-vs-san-clemente.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-san-bernardo-vs-san-clemente>
 - [Venta en San Bernardo (Argentina) vs Silves (Portugal): Silves (Portugal) es 9,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-san-bernardo-ar-vs-silves-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-san-bernardo-ar-vs-silves-pt>
+- [Venta en San Bernardo (Argentina) vs Troyes (Francia): Troyes (Francia) es 2,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-san-bernardo-ar-vs-troyes-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-san-bernardo-ar-vs-troyes-fr>
 - [Venta en San Bernardo (Argentina) vs West Kelowna (Canadá): West Kelowna (Canadá) es 10,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-san-bernardo-ar-vs-west-kelowna-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-san-bernardo-ar-vs-west-kelowna-ca>
 - [Venta en San Carlos de Bariloche (Argentina) vs Santa Rosa (Brasil): San Carlos de Bariloche (Argentina) es 2,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-san-carlos-de-bariloche-ar-vs-santa-rosa-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-san-carlos-de-bariloche-ar-vs-santa-rosa-br>
 - [Venta en San Carlos de Bariloche (Argentina) vs Santo Domingo (República Dominicana): Santo Domingo (República Dominicana) es 1,3 veces más cara en dólares (dic](comparar-venta-san-carlos-de-bariloche-ar-vs-santo-domingo-do.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-san-carlos-de-bariloche-ar-vs-santo-domingo-do>
