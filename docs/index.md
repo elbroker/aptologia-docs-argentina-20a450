@@ -1,4 +1,4 @@
-# Estudios de vivienda: Argentina — Aptología (780 estudios)
+# Estudios de vivienda: Argentina — Aptología (782 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -604,6 +604,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Mar del Tuyú (Argentina) vs Santa Teresita (Argentina): Santa Teresita (Argentina) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-mar-del-tuyu-vs-santa-teresita.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-mar-del-tuyu-vs-santa-teresita>
 - [Venta en Mar del Tuyú (Argentina) vs Sobradinho (Brasil): Sobradinho (Brasil) es 3,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-mar-del-tuyu-ar-vs-sobradinho-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-mar-del-tuyu-ar-vs-sobradinho-br>
 - [Venta en Mendoza (Argentina) vs Palmela (Portugal): Palmela (Portugal) es 4,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-mendoza-ar-vs-palmela-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-mendoza-ar-vs-palmela-pt>
+- [Venta en Mendoza (Argentina) vs Pinamar (Argentina): Pinamar (Argentina) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-mendoza-vs-pinamar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-mendoza-vs-pinamar>
 - [Venta en Mendoza (Argentina) vs Punta Cana (República Dominicana): Punta Cana (República Dominicana) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-mendoza-ar-vs-punta-cana-do.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-mendoza-ar-vs-punta-cana-do>
 - [Venta en Mendoza (Argentina) vs San Vicente (Argentina): San Vicente (Argentina) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-mendoza-vs-san-vicente.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-mendoza-vs-san-vicente>
 - [Venta en Mendoza (Argentina) vs Santa Rosa (Brasil): Mendoza (Argentina) es 1,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-mendoza-ar-vs-santa-rosa-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-mendoza-ar-vs-santa-rosa-br>
@@ -651,6 +652,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Neuquén (Argentina) vs Sintra (Portugal): Sintra (Portugal) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-neuquen-ar-vs-sintra-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-neuquen-ar-vs-sintra-pt>
 - [Venta en Neuquén (Argentina) vs Talca (Chile): Neuquén (Argentina) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-neuquen-ar-vs-talca-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-neuquen-ar-vs-talca-cl>
 - [Venta en Neuquén (Argentina) vs West Kelowna (Canadá): West Kelowna (Canadá) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-neuquen-ar-vs-west-kelowna-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-neuquen-ar-vs-west-kelowna-ca>
+- [Venta en Paraná (Argentina) vs Peniche (Portugal): Peniche (Portugal) es 6,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-parana-ar-vs-peniche-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-parana-ar-vs-peniche-pt>
 - [Venta en Paraná (Argentina) vs Puchuncaví (Chile): Puchuncaví (Chile) es 7,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-parana-ar-vs-puchuncavi-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-parana-ar-vs-puchuncavi-cl>
 - [Venta en Paraná (Argentina) vs Punta Cana (República Dominicana): Punta Cana (República Dominicana) es 2,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-parana-ar-vs-punta-cana-do.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-parana-ar-vs-punta-cana-do>
 - [Venta en Paraná (Argentina) vs Saint-Denis (Francia): Saint-Denis (Francia) es 3,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-parana-ar-vs-saint-denis-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-parana-ar-vs-saint-denis-fr>
